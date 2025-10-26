@@ -1,0 +1,291 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&display=swap');
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    margin: 0;
+}
+header .line {
+    background-color: #117050;
+    height: 10px;
+}
+/* Container usado na maior parte das sections */
+.container {
+    max-width: 1140px;
+    margin: auto;
+}
+/* Barra verde utilizada em algumas partes do layout. */
+.bar {
+    background-color: #006341;
+    width: 168px;
+    height: 22px;
+}
+h1 {
+    font-family: 'Oswald', sans-serif;
+    font-weight: bold;
+    font-size: 100px;
+    line-height: 90px;
+    margin: 0px;
+    margin-bottom: 30px;
+}
+h2 {
+    font-family: 'Oswald', sans-serif;
+    font-weight: bold;
+    font-size: 40px;
+    line-height: 50px;
+    margin: 0px;
+    margin-bottom: 10px;
+}
+/* Area destinada as estilizações do header */
+.header--area {
+    display: flex;
+    justify-content: space-between;
+    height: 100px;
+    align-items: center;
+}
+.header--right {
+    display: flex;
+    align-items: center;
+}
+.header--left img {
+    width: 64px;
+    height: 64px;
+}
+.header--search form {
+    display: flex;
+}
+.header--search input {
+    font-size: 16px;
+    padding: 10px 14px;
+    border: 1px solid #c7c7c7;
+    outline: 0;
+    width: 100%;
+    max-width: 220px;
+}
+.header--search button {
+    border: 0;
+    background: transparent;
+    margin-left: -30px;
+    cursor: pointer;
+
+}
+.header--search button img {
+    width: 16px;
+    height: 16px;
+}
+.header--menu {
+    margin-left: 70px;
+    cursor: pointer;
+}
+.header--menu img {
+    width: 24px;
+    height: 24px;
+}
+/* Fim do header */
+/* Area destinada as estilizações do banner principal */
+.banner {
+    background-image: url('../images/bg.jpg');
+    background-position: center;
+    background-size: cover;
+    padding-top: 90px;
+    padding-bottom: 90px;
+}
+.banner--images {
+    margin-top: 60px;
+}
+.banner--images img {
+    width: 150px;
+    height: 150px;
+    border: 6px solid #117050;
+    border-radius: 50%;
+    margin-right: 40px;
+}
+/* Fim do banner */
+/* Area destinada as estilizações das sections */
+.area1, .area2, .area3 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+.area1--content, .area2--content {
+    padding: 80px;
+}
+.area1--img1 {
+    height: 350px;
+    background-image: url('../images/f2.jpg');
+    background-size: cover;
+    background-position: center;
+}
+.area1--img2 {
+    grid-column: 2 / 3;
+    grid-row: 1 / 3;
+    background-image: url('../images/f1.jpg');
+    background-size: cover;
+    background-position: center;
+}
+.area2--img1 {
+    grid-column: 1 / 2;
+    grid-row: 1 / 3;
+    background-image: url('../images/f3.jpg');
+    background-size: cover;
+    background-position: center;
+}
+.area2--img2 {
+    height: 350px;
+    background-image: url('../images/f4.jpg');
+    background-size: cover;
+    background-position: center;
+}
+.area1--quote {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 15px;
+    font-style: italic;
+    margin: 0px;
+    margin-bottom: 30px;
+}
+.area1--text, .area2--text, .area3--text, .area4--text {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 16px;
+    text-align: justify;
+    margin: 0px;
+    margin-bottom: 40px;
+}
+.area1 a, .area2 a, .area3 a, .area4 a {
+    text-decoration: none;
+    border: 2px solid #006341;
+    border-radius: 3%;
+    margin: -5px;
+    padding: 10px 30px;
+    color: rgb(53, 53, 53);
+    transition: color 0.4s ease;
+    transition: background-color 0.4s;
+}
+.area1 a:hover, .area2 a:hover, .area3 a:hover, .area4 a:hover {
+    color: rgb(250, 250, 250);
+    background-color: #0b9967;
+}
+.area1 button, .area2 button, .area3 button, .area4 button {
+    font-family: 'Open Sans', sans-serif;
+    border: none;
+    text-decoration: none;
+    margin: 0px;
+    letter-spacing: 2px;
+    background-color: transparent;
+    cursor: pointer;
+}
+.area3--content {
+    padding: 320px 80px;
+    background-image: url('../images/bg2.jpg');
+    background-size: cover;
+    background-position: left;
+}
+.area3--img1 {
+    background-image: url('../images/f5.jpg');
+    background-size: cover;
+    background-position: center;
+}
+.area4 {
+    background-color: #e9eaef;
+    display: grid;
+    grid-template-columns: 500px 1fr;
+}
+.area4--content {
+    padding: 300px 80px;
+}
+.area4--img1 {
+    background-image: url('../images/bg3.jpg');
+    background-size: cover;
+    background-position: left;
+}
+.area5 {
+    height: 1000px;
+    background-image: url('../images/bg4.jpg');
+    background-size: cover;
+    background-position: center;
+}
+/* Fim das sections */
+/* Area destinada as estilizações do footer */
+footer {
+    background-color: #333;
+    color: white;
+    padding: 80px;
+    text-align: center;
+}
+footer a {
+    text-decoration: none;
+    color: white;
+}
+footer a:hover {
+    color: #006341;
+}
+/* Fim do footer */
+@media (min-width: 769px) and (max-width: 1140px) {
+    .container {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+    .header--menu {
+        margin-right: 40px;
+    }
+}
+
+@media (min-width: 426px) and (max-width: 768px) {
+    .container {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+    .area1 {
+        grid-template-columns: 3fr 2fr;
+    }
+    .area2 {
+        grid-template-columns: 2fr 3fr;
+    }
+    .area3 {
+        grid-template-columns: 3fr 2fr;
+    }
+    .header--menu {
+        margin-right: 30px;
+    }
+}
+
+@media (min-width: 320px) and (max-width: 425px) {
+    .container {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+    h1 {
+        font-size: 50px;
+        line-height: 50px;
+    }
+    h2 {
+        font-size: 25px;
+        line-height: 30px;
+    }
+    .header--search input {
+        max-width: 80px;
+        margin-left: 20px;
+    }
+    .header--menu {
+        margin-left: 20px;
+    }
+    .banner--images img {
+        width: 70px;
+        height: 70px;
+        border: 3px solid #117050;
+        margin-right: 10px;
+    }
+    .area1, .area2, .area3, .area4 {
+        grid-template-columns: 1fr;
+    }
+    .area1--content, .area2--content, .area3--content, .area4--content {
+        padding: 40px;
+    }
+    .area1--img1 {
+        height: 250px;
+    }
+    .area5 {
+        height: 400px;
+    }
+    footer {
+        font-size: 12px;
+        padding: 40px 20px;
+    }
+}
